@@ -1,0 +1,152 @@
+<!DOCTYPE html> <!-- Indica que estamos usando HTML5 -->
+<html lang="es"> <!-- Inicio del documento HTML y especifica que está en español -->
+
+<head> <!-- Inicio de la parte de configuración -->
+<meta charset="UTF-8"> <!-- Permite usar acentos y caracteres especiales -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace que funcione bien en celular -->
+<title>venta de articulos de beisbol</title> <!-- Título que aparece en la pestaña del navegador -->
+<style> /* Inicio de estilos CSS */
+
+/* ===== ESTILO GENERAL ===== */
+body{ /* Aplica estilo a todo el cuerpo de la página */ 
+    font-family: Arial, sans-serif; /* Cambia el tipo de letra */
+    margin: 0; /* Quita el margen que agrega el navegador por defecto */
+    background-color: rgb(34, 191, 194); /* Color del Fondo de Todo el cuerpo */
+}
+
+/* ===== ENCABEZADO ===== */
+header{ /* Estilo del encabezado */
+    background-image: url("beisx.jpg"); /*imagen de fondo*/
+    background:cover; /* Ajusta la imagen al tamaño del encabezado */
+    background-position:center;/* Centra la imagen */
+    color:rgb(168, 15, 15); /* Color del texto */
+    text-align:center; /* Centra el texto */
+    padding: 40px 40px; /* Espacio interno arriba/abajo y lados */
+}
+/* ===== MENÚ ===== */
+nav{ /* Barra de navegación */
+    background-color: rgb(6, 125, 171); /* Fondo negro */
+    text-align: left; /* coloca a  la Izquierda los enlaces */
+}
+
+nav a{ /* Estilo de los enlaces del menú */
+    color: rgb(0, 0, 0); /* Color del texto */
+    text-decoration: none; /* Quita el subrayado */
+    padding: 15px; /* Espacio interno */
+    display: inline-block; /* Permite aplicar padding correctamente */
+}
+
+nav a:hover{ /* Cuando pasamos el mouse */
+    background-color: rgb(46, 11, 220); /* Cambia fondo */
+    color: rgb(0, 0, 0); /* Cambia color del texto */
+}
+
+/* ===== SUBMENÚ ===== */
+.dropdown{ /* Contenedor del menú desplegable */
+    display: inline-block; /* Permite que esté en línea */
+    position: relative; /* Necesario para posicionar el submenú */
+}
+
+.dropdown-content{ /* Submenú oculto */
+    display: none; /* Oculto por defecto */
+    position: absolute; /* Se posiciona debajo */
+    background-color: rgb(255, 1, 1); /* Fondo gris */
+}
+
+.dropdown-content a{ /* Enlaces del submenú */
+    display: block; /* Uno debajo del otro */
+}
+
+.dropdown:hover .dropdown-content{ /* Cuando pasamos el mouse */
+    display: block; /* Se muestra el submenú */
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+.contenedor{ /* Contenedor general */
+    display: flex; /* Coloca elementos uno al lado del otro */
+    padding: 20px; /* Espacio interno */
+}
+
+main{ /* Parte principal */
+    width: 70%; /* Ocupa 70% del espacio */
+}
+
+aside{ /* Barra lateral */
+    width: 30%; /* Ocupa 30% del espacio */
+    text-align: center; /* Centra el contenido */
+}
+
+aside img{ /* Imágenes de la barra lateral */
+    width: 120px; /* Ancho */
+    height: 120px; /* Alto */
+    border-radius: 50%; /* Hace la imagen circular */
+    display: block; /* Hace que esté en su propia línea */
+    margin: 15px auto; /* Espacio y centrado */
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer{ /* Estilo del pie de página */
+    background-color: black; /* Fondo negro */
+    color: rgb(174, 1, 1); /* Texto blanco */
+    text-align: center; /* Centra texto */
+    padding: 15px; /* Espacio interno */
+}
+
+</style> <!-- Fin de estilos -->
+</head> <!-- Fin de la parte de configuración -->
+
+<body> <!-- Inicio del contenido visible -->
+<audio src="WhatsApp Audio.mp4" autoplay loop></audio>
+<header> <!-- Encabezado -->
+    <h1>venta de articulos de beisbol</h1> <!-- Nombre del negocio -->
+    <h3>Los mejores modelos que hay en el mundo</h3> <!-- Eslogan -->
+</header>
+
+<nav> <!-- Menú de navegación -->
+    <a href="articulos.html">Productos</a> <!-- Opción del menú -->
+    <a href="Costos.html">precios</a> <!-- Opción del menú -->
+    <div class="dropdown"> <!-- Menú desplegable -->
+        <a href="file:///C:/Users/User/OneDrive/Desktop/Nueva_carpeta/formulario.html?producto=&medida=chica&color=&marca=&nombre=&telefono=&direccion=">pedido</a> <!-- Opción principal -->
+        <div class="dropdown-content"> <!-- Submenú -->
+            <a href="medidas.html">medidas</a> <!-- Subopción -->
+            <a href="colores.html">colores</a> <!-- Subopción -->
+        </div>
+    </div>
+    <a href="Marcas.html">Marcas</a> <!-- Opción principal -->
+    <a href="Galeria.html">Galeria</a> <!-- Opción del menú -->
+</nav>
+
+<div class="contenedor"> <!-- Contenedor principal -->
+
+    <main> <!-- Sección principal -->
+        <h2>Bienvenidos</h2> <!-- Título -->
+        <p>Los productos de beisbol son muy reconocidos a nivel mundial y tener uno de buena calidad es fundamental, y eso es lo que hacemos darte una muy buena calidad sobre los productos</p>
+        <p>Aqui tenemos la mejor variedad de articulos para saciar sus gustos.</p>
+        <p>tenemos varios productos como bates, guantes para servir, guantes de bateo, spikes(zapatos para poder jugar) y cascos</p>
+        <p>Contamos con varias marcas para su eleccion, ofreciendo calidad y buen precio.</p>
+        <br><br><hr>                  <!--Agregamos espacios y la barra horizontal-->
+        <p> Tenemos garantia en cualquier producto que sufra alguna roptura en cualquier parte del producto y una muy buena atencion al cliente</p>
+        <p>Si nos visita no se arrepentira de haberlo hecho.</p>
+        <p>Tenga un excelente dia</p>
+    </main>
+
+    <aside> <!-- Barra lateral -->
+        <h3>Mascotas</h3>
+        <img src="mascota.webp"> <!--Agregamos las imagenes de la barra lateral-->
+
+        <h3>Spikes</h3>
+        <img src="spikes de beis.jpg">
+
+        <h3>Cascos</h3>
+        <img src="casco.jpg">
+    </aside>
+
+</div>
+
+<footer> <!-- Pie de página -->
+    <p>Gracias por su preferencia, los queremos mucho</p>
+    <p>Calle 25 x 26 Tixméhuac, Yucatán</p>
+</footer>
+
+</body> <!-- Fin del contenido visible -->
+</html> <!-- Fin del documento -->
